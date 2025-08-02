@@ -119,9 +119,7 @@ const Navbar = ({ isLoggedIn, setIsLoggedIn }) => {
           <button onClick={() => { navigate("/timeline"); setSliderOpen(false); }} className="hover:text-hoverColor text-left flex justify-between items-center">
             Symptom Timeline <CalendarClock size={22} color="#37af9a" />
           </button>
-          <button onClick={() => { navigate("/planner"); setSliderOpen(false); }} className="hover:text-hoverColor text-left flex justify-between items-center">
-            Preventive Planner <ClipboardCheck size={22} color="#37af9a" />
-          </button>
+          
           <button onClick={() => { navigate("/report"); setSliderOpen(false); }} className="hover:text-hoverColor text-left flex justify-between items-center">
             Report Analyzer <FileBarChart2 size={22} color="#37af9a" />
           </button>
